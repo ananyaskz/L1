@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <section>
+        <img class="mySlides" src="bird.jpg" style="height :400px;">
+        <img class="mySlides" src="Butterfly.webp" style="height :400px;">
+        <img class="mySlides" src="Season.jpg" style="height :400px;">
+    </section>
+    <script>
+        var MyIndex = 0;
+        carousel();
+        function carousel() {
+            var i;
+            var x = document.getElementsByClassName("mySlides");
+            for (i = 0; i < x.length; i++) {
+                x[i].style.display = "none";  
+            }
+            MyIndex++;
+            if (MyIndex > x.length) 
+            {
+            MyIndex = 1
+        }    
+            x[MyIndex-1].style.display = "block";  
+            setTimeout(carousel, 3000); 
+    }
+    </script>
+</body>
+</html>
